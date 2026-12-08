@@ -3211,5 +3211,8 @@
   "Same Title": "אותה כותרת",
   "Other Books": "ספרים אחרים",
   "Pick entries to merge into this one, such as the same book read from another file.": "בחרו רשומות למיזוג לתוך רשומה זו, למשל אותו ספר שנקרא מקובץ אחר.",
-  "Pick the entry to keep. The others merge into it.": "בחרו את הרשומה שתישאר. האחרות ימוזגו לתוכה."
+  "Pick the entry to keep. The others merge into it.": "בחרו את הרשומה שתישאר. האחרות ימוזגו לתוכה.",
+  "Unpin Book Details": "בטל הצמדת פרטי ספר",
+  "Pin Book Details": "הצמד פרטי ספר",
+  "Select a book to see its details": "בחר ספר כדי לראות את פרטיו"
 }

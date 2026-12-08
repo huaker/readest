@@ -3053,5 +3053,8 @@
   "Same Title": "相同書名",
   "Other Books": "其他書籍",
   "Pick entries to merge into this one, such as the same book read from another file.": "選擇要合併到此項目的項目，例如從另一個檔案讀過的同一本書。",
-  "Pick the entry to keep. The others merge into it.": "選擇要保留的項目，其他項目會合併到其中。"
+  "Pick the entry to keep. The others merge into it.": "選擇要保留的項目，其他項目會合併到其中。",
+  "Unpin Book Details": "取消固定書籍詳情",
+  "Pin Book Details": "固定書籍詳情",
+  "Select a book to see its details": "選擇一本書以查看詳情"
 }

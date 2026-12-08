@@ -3132,5 +3132,8 @@
   "Same Title": "Bir xil nom",
   "Other Books": "Boshqa kitoblar",
   "Pick entries to merge into this one, such as the same book read from another file.": "Bunga birlashtiriladigan yozuvlarni tanlang, masalan boshqa fayldan oʻqilgan oʻsha kitob.",
-  "Pick the entry to keep. The others merge into it.": "Qoladigan yozuvni tanlang. Qolganlari unga birlashtiriladi."
+  "Pick the entry to keep. The others merge into it.": "Qoladigan yozuvni tanlang. Qolganlari unga birlashtiriladi.",
+  "Unpin Book Details": "Kitob tafsilotlarini mahkamlashdan boʻshatish",
+  "Pin Book Details": "Kitob tafsilotlarini mahkamlash",
+  "Select a book to see its details": "Tafsilotlarini koʻrish uchun kitobni tanlang"
 }
