@@ -3132,5 +3132,9 @@
   "Same Title": "Zelfde titel",
   "Other Books": "Andere boeken",
   "Pick entries to merge into this one, such as the same book read from another file.": "Kies items om in dit item samen te voegen, zoals hetzelfde boek gelezen uit een ander bestand.",
-  "Pick the entry to keep. The others merge into it.": "Kies het item dat blijft. De andere worden erin samengevoegd."
+  "Pick the entry to keep. The others merge into it.": "Kies het item dat blijft. De andere worden erin samengevoegd.",
+  "Unpin Book Details": "Boekdetails losmaken",
+  "Pin Book Details": "Boekdetails vastmaken",
+  "Select a book to see its details": "Selecteer een boek om de details te zien",
+  "Resize Book Details": "Formaat Boekdetails Aanpassen"
 }

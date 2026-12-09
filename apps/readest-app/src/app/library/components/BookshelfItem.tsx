@@ -30,6 +30,7 @@ import BookItem from './BookItem';
 import GroupItem from './GroupItem';
 import BookContextMenuPopup, { type BookContextMenuItem } from './BookContextMenuPopup';
 import { useOpenBook } from '../hooks/useOpenBook';
+import { useBookFocus, useBookTap } from '../hooks/useBookTap';
 
 // A native popup blocks Tauri's main thread until the menu is dismissed and
 // holds the webview's resources table lock for that whole time, while
@@ -168,16 +169,18 @@ const BookshelfItem: React.FC<BookshelfItemProps> = ({
     handleShowDetailsBook(book);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  const tapBook = useBookTap(openBook, showBookDetailsModal);
+  const focusBook = useBookFocus(showBookDetailsModal);
 
   const handleBookClick = useCallback(
-    async (book: Book) => {
+    (book: Book, byKey?: boolean) => {
       if (isSelectMode) {
         toggleSelection(book.hash);
         return;
       }
-      await openBook(book);
+      tapBook(book, byKey);
     },
-    [isSelectMode, openBook, toggleSelection],
+    [isSelectMode, tapBook, toggleSelection],
   );
 
   const handleGroupClick = useCallback(
@@ -405,13 +408,13 @@ const BookshelfItem: React.FC<BookshelfItemProps> = ({
 
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const handleOpenItem = useCallback(
-    throttle(() => {
+    throttle((byKey?: boolean) => {
       if (isSelectMode) {
         handleSelectItem();
         return;
       }
       if ('format' in item) {
-        handleBookClick(item as Book);
+        handleBookClick(item as Book, byKey);
       } else {
         handleGroupClick(item as BooksGroup);
       }
@@ -459,7 +462,7 @@ const BookshelfItem: React.FC<BookshelfItemProps> = ({
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      handleOpenItem();
+      handleOpenItem(true);
     }
     if (e.key === 'ContextMenu' || (e.shiftKey && e.key === 'F10')) {
       e.preventDefault();
@@ -516,6 +519,9 @@ const BookshelfItem: React.FC<BookshelfItemProps> = ({
           transition: 'transform 0.2s',
         }}
         onKeyDown={handleKeyDown}
+        onFocus={(e) => {
+          if ('format' in item && !isSelectMode) focusBook(e, item);
+        }}
         onPointerEnter={() => {
           if (appService?.hasContextMenu && !appService.isLinuxApp) void ensureMenu();
         }}

@@ -3448,5 +3448,9 @@
   "Same Title": "العنوان نفسه",
   "Other Books": "كتب أخرى",
   "Pick entries to merge into this one, such as the same book read from another file.": "اختر الإدخالات لدمجها في هذا الإدخال، مثل الكتاب نفسه مقروءًا من ملف آخر.",
-  "Pick the entry to keep. The others merge into it.": "اختر الإدخال الذي سيبقى. تُدمج الإدخالات الأخرى فيه."
+  "Pick the entry to keep. The others merge into it.": "اختر الإدخال الذي سيبقى. تُدمج الإدخالات الأخرى فيه.",
+  "Unpin Book Details": "إلغاء تثبيت تفاصيل الكتاب",
+  "Pin Book Details": "تثبيت تفاصيل الكتاب",
+  "Select a book to see its details": "اختر كتابًا لعرض تفاصيله",
+  "Resize Book Details": "تغيير حجم تفاصيل الكتاب"
 }

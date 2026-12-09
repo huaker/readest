@@ -3290,5 +3290,9 @@
   "Same Title": "Ten sam tytuł",
   "Other Books": "Inne książki",
   "Pick entries to merge into this one, such as the same book read from another file.": "Wybierz wpisy do scalenia z tym, np. tę samą książkę czytaną z innego pliku.",
-  "Pick the entry to keep. The others merge into it.": "Wybierz wpis, który zostanie. Pozostałe zostaną z nim scalone."
+  "Pick the entry to keep. The others merge into it.": "Wybierz wpis, który zostanie. Pozostałe zostaną z nim scalone.",
+  "Unpin Book Details": "Odczep szczegóły książki",
+  "Pin Book Details": "Przypnij szczegóły książki",
+  "Select a book to see its details": "Wybierz książkę, aby zobaczyć jej szczegóły",
+  "Resize Book Details": "Zmień rozmiar szczegółów książki"
 }

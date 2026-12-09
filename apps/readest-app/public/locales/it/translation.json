@@ -3211,5 +3211,9 @@
   "Same Title": "Stesso titolo",
   "Other Books": "Altri libri",
   "Pick entries to merge into this one, such as the same book read from another file.": "Scegli le voci da unire a questa, come lo stesso libro letto da un altro file.",
-  "Pick the entry to keep. The others merge into it.": "Scegli la voce da mantenere. Le altre vengono unite a essa."
+  "Pick the entry to keep. The others merge into it.": "Scegli la voce da mantenere. Le altre vengono unite a essa.",
+  "Unpin Book Details": "Sblocca dettagli libro",
+  "Pin Book Details": "Blocca dettagli libro",
+  "Select a book to see its details": "Seleziona un libro per vederne i dettagli",
+  "Resize Book Details": "Ridimensiona dettagli libro"
 }

@@ -3053,5 +3053,9 @@
   "Same Title": "Tajuk sama",
   "Other Books": "Buku lain",
   "Pick entries to merge into this one, such as the same book read from another file.": "Pilih entri untuk digabungkan ke entri ini, seperti buku yang sama dibaca daripada fail lain.",
-  "Pick the entry to keep. The others merge into it.": "Pilih entri yang hendak disimpan. Yang lain digabungkan ke dalamnya."
+  "Pick the entry to keep. The others merge into it.": "Pilih entri yang hendak disimpan. Yang lain digabungkan ke dalamnya.",
+  "Unpin Book Details": "Nyahpin Butiran Buku",
+  "Pin Book Details": "Pin Butiran Buku",
+  "Select a book to see its details": "Pilih buku untuk melihat butirannya",
+  "Resize Book Details": "Ubah Saiz Butiran Buku"
 }

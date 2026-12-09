@@ -3053,5 +3053,9 @@
   "Same Title": "같은 제목",
   "Other Books": "다른 책",
   "Pick entries to merge into this one, such as the same book read from another file.": "이 항목에 병합할 항목을 고르세요. 예를 들어 다른 파일로 읽은 같은 책입니다.",
-  "Pick the entry to keep. The others merge into it.": "남길 항목을 고르세요. 나머지는 여기에 병합됩니다."
+  "Pick the entry to keep. The others merge into it.": "남길 항목을 고르세요. 나머지는 여기에 병합됩니다.",
+  "Unpin Book Details": "책 세부 정보 고정 해제",
+  "Pin Book Details": "책 세부 정보 고정",
+  "Select a book to see its details": "책을 선택하면 세부 정보가 표시됩니다",
+  "Resize Book Details": "책 세부 정보 크기 조정"
 }

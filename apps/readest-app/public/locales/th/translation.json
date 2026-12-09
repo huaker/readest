@@ -3053,5 +3053,9 @@
   "Same Title": "ชื่อเรื่องเดียวกัน",
   "Other Books": "หนังสืออื่น",
   "Pick entries to merge into this one, such as the same book read from another file.": "เลือกรายการที่จะรวมเข้ากับรายการนี้ เช่น หนังสือเล่มเดียวกันที่อ่านจากไฟล์อื่น",
-  "Pick the entry to keep. The others merge into it.": "เลือกรายการที่จะเก็บไว้ รายการอื่นจะถูกรวมเข้ากับรายการนั้น"
+  "Pick the entry to keep. The others merge into it.": "เลือกรายการที่จะเก็บไว้ รายการอื่นจะถูกรวมเข้ากับรายการนั้น",
+  "Unpin Book Details": "ยกเลิกการตรึงรายละเอียดหนังสือ",
+  "Pin Book Details": "ตรึงรายละเอียดหนังสือ",
+  "Select a book to see its details": "เลือกหนังสือเพื่อดูรายละเอียด",
+  "Resize Book Details": "ปรับขนาดรายละเอียดหนังสือ"
 }
