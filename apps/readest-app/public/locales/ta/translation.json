@@ -3135,5 +3135,6 @@
   "Pick the entry to keep. The others merge into it.": "வைத்திருக்க வேண்டிய பதிவைத் தேர்ந்தெடுக்கவும். மற்றவை அதில் இணைக்கப்படும்.",
   "Unpin Book Details": "புத்தக விவரங்களைப் பின் நீக்கு",
   "Pin Book Details": "புத்தக விவரங்களைப் பின் செய்",
-  "Select a book to see its details": "விவரங்களைக் காண ஒரு புத்தகத்தைத் தேர்ந்தெடுக்கவும்"
+  "Select a book to see its details": "விவரங்களைக் காண ஒரு புத்தகத்தைத் தேர்ந்தெடுக்கவும்",
+  "Resize Book Details": "புத்தக விவரங்களை மீட்டமைக்கவும்"
 }

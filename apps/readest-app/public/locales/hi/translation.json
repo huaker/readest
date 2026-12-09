@@ -3135,5 +3135,6 @@
   "Pick the entry to keep. The others merge into it.": "रखने के लिए प्रविष्टि चुनें। बाकी उसमें मिल जाएँगी।",
   "Unpin Book Details": "पुस्तक विवरण अनपिन करें",
   "Pin Book Details": "पुस्तक विवरण पिन करें",
-  "Select a book to see its details": "विवरण देखने के लिए एक पुस्तक चुनें"
+  "Select a book to see its details": "विवरण देखने के लिए एक पुस्तक चुनें",
+  "Resize Book Details": "पुस्तक विवरण का आकार बदलें"
 }

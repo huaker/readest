@@ -3135,5 +3135,6 @@
   "Pick the entry to keep. The others merge into it.": "Επιλέξτε την καταχώριση που θα μείνει. Οι υπόλοιπες συγχωνεύονται σε αυτήν.",
   "Unpin Book Details": "Αποκαθήλωση λεπτομερειών βιβλίου",
   "Pin Book Details": "Καθήλωση λεπτομερειών βιβλίου",
-  "Select a book to see its details": "Επιλέξτε ένα βιβλίο για να δείτε τις λεπτομέρειές του"
+  "Select a book to see its details": "Επιλέξτε ένα βιβλίο για να δείτε τις λεπτομέρειές του",
+  "Resize Book Details": "Αλλαγή μεγέθους λεπτομερειών βιβλίου"
 }

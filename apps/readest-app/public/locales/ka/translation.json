@@ -3135,5 +3135,6 @@
   "Pick the entry to keep. The others merge into it.": "აირჩიეთ ჩანაწერი, რომელიც დარჩება. დანარჩენები მასში გაერთიანდება.",
   "Unpin Book Details": "წიგნის დეტალების ჩამაგრების მოხსნა",
   "Pin Book Details": "წიგნის დეტალების ჩამაგრება",
-  "Select a book to see its details": "აირჩიეთ წიგნი მისი დეტალების სანახავად"
+  "Select a book to see its details": "აირჩიეთ წიგნი მისი დეტალების სანახავად",
+  "Resize Book Details": "წიგნის დეტალების ზომის შეცვლა"
 }

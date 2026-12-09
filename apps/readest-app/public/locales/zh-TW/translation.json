@@ -3056,5 +3056,6 @@
   "Pick the entry to keep. The others merge into it.": "選擇要保留的項目，其他項目會合併到其中。",
   "Unpin Book Details": "取消固定書籍詳情",
   "Pin Book Details": "固定書籍詳情",
-  "Select a book to see its details": "選擇一本書以查看詳情"
+  "Select a book to see its details": "選擇一本書以查看詳情",
+  "Resize Book Details": "調整書籍詳情大小"
 }

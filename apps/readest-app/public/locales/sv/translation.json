@@ -3135,5 +3135,6 @@
   "Pick the entry to keep. The others merge into it.": "Välj posten som ska behållas. De andra slås ihop med den.",
   "Unpin Book Details": "Lossa bokdetaljer",
   "Pin Book Details": "Fäst bokdetaljer",
-  "Select a book to see its details": "Välj en bok för att se dess detaljer"
+  "Select a book to see its details": "Välj en bok för att se dess detaljer",
+  "Resize Book Details": "Ändra storlek på bokdetaljer"
 }

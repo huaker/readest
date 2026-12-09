@@ -3214,5 +3214,6 @@
   "Pick the entry to keep. The others merge into it.": "Alege intrarea care rămâne. Celelalte se combină în ea.",
   "Unpin Book Details": "Anulează fixarea detaliilor cărții",
   "Pin Book Details": "Fixează detaliile cărții",
-  "Select a book to see its details": "Selectează o carte pentru a vedea detaliile ei"
+  "Select a book to see its details": "Selectează o carte pentru a vedea detaliile ei",
+  "Resize Book Details": "Redimensionează detaliile cărții"
 }

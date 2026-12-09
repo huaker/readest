@@ -3135,5 +3135,6 @@
   "Pick the entry to keep. The others merge into it.": "තබා ගත යුතු ඇතුළත් කිරීම තෝරන්න. අනෙක් ඒවා එයට ඒකාබද්ධ වේ.",
   "Unpin Book Details": "පොතේ විස්තර ගලවන්න",
   "Pin Book Details": "පොතේ විස්තර අමුණන්න",
-  "Select a book to see its details": "විස්තර බැලීමට පොතක් තෝරන්න"
+  "Select a book to see its details": "විස්තර බැලීමට පොතක් තෝරන්න",
+  "Resize Book Details": "පොතේ විස්තරවල ප්‍රමාණය වෙනස් කරන්න"
 }

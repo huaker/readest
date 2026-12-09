@@ -3293,5 +3293,6 @@
   "Pick the entry to keep. The others merge into it.": "Izberite vnos, ki ostane. Drugi se združijo vanj.",
   "Unpin Book Details": "Odpni podrobnosti o knjigi",
   "Pin Book Details": "Pripni podrobnosti o knjigi",
-  "Select a book to see its details": "Izberite knjigo za ogled njenih podrobnosti"
+  "Select a book to see its details": "Izberite knjigo za ogled njenih podrobnosti",
+  "Resize Book Details": "Spremeni velikost podrobnosti o knjigi"
 }

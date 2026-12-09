@@ -3214,5 +3214,6 @@
   "Pick the entry to keep. The others merge into it.": "Scegli la voce da mantenere. Le altre vengono unite a essa.",
   "Unpin Book Details": "Sblocca dettagli libro",
   "Pin Book Details": "Blocca dettagli libro",
-  "Select a book to see its details": "Seleziona un libro per vederne i dettagli"
+  "Select a book to see its details": "Seleziona un libro per vederne i dettagli",
+  "Resize Book Details": "Ridimensiona dettagli libro"
 }

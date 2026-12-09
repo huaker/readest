@@ -3135,5 +3135,6 @@
   "Pick the entry to keep. The others merge into it.": "Válaszd ki a megtartandó bejegyzést. A többi ebbe egyesül.",
   "Unpin Book Details": "Könyv részletei rögzítésének feloldása",
   "Pin Book Details": "Könyv részleteinek rögzítése",
-  "Select a book to see its details": "Válassz ki egy könyvet a részletei megtekintéséhez"
+  "Select a book to see its details": "Válassz ki egy könyvet a részletei megtekintéséhez",
+  "Resize Book Details": "Könyv részleteinek átméretezése"
 }

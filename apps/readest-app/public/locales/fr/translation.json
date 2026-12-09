@@ -3214,5 +3214,6 @@
   "Pick the entry to keep. The others merge into it.": "Choisissez l’entrée à conserver. Les autres y sont fusionnées.",
   "Unpin Book Details": "Détacher les détails du livre",
   "Pin Book Details": "Épingler les détails du livre",
-  "Select a book to see its details": "Sélectionnez un livre pour voir ses détails"
+  "Select a book to see its details": "Sélectionnez un livre pour voir ses détails",
+  "Resize Book Details": "Redimensionner les Détails du livre"
 }

@@ -3293,5 +3293,6 @@
   "Pick the entry to keep. The others merge into it.": "Выберите запись, которая останется. Остальные будут объединены с ней.",
   "Unpin Book Details": "Открепить детали книги",
   "Pin Book Details": "Закрепить детали книги",
-  "Select a book to see its details": "Выберите книгу, чтобы увидеть её детали"
+  "Select a book to see its details": "Выберите книгу, чтобы увидеть её детали",
+  "Resize Book Details": "Изменить размер панели сведений о книге"
 }
