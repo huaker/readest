@@ -3132,5 +3132,12 @@
   "Same Title": "Gleicher Titel",
   "Other Books": "Andere Bücher",
   "Pick entries to merge into this one, such as the same book read from another file.": "Wähle Einträge, die in diesen zusammengeführt werden, etwa dasselbe Buch aus einer anderen Datei.",
-  "Pick the entry to keep. The others merge into it.": "Wähle den Eintrag, der bleibt. Die anderen werden darin zusammengeführt."
+  "Pick the entry to keep. The others merge into it.": "Wähle den Eintrag, der bleibt. Die anderen werden darin zusammengeführt.",
+  "Text recognition failed on page {{page}}": "Texterkennung auf Seite {{page}} fehlgeschlagen",
+  "Text recognition failed": "Texterkennung fehlgeschlagen",
+  "Recognize Text": "Texterkennung",
+  "Text Language": "Textsprache",
+  "Recognizing text: {{progress}}%": "Text wird erkannt: {{progress}}%",
+  "Preparing text recognition...": "Texterkennung wird vorbereitet...",
+  "Text recognition continues in the background.": "Die Texterkennung läuft im Hintergrund weiter."
 }

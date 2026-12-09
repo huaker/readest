@@ -3132,5 +3132,12 @@
   "Same Title": "එකම මාතෘකාව",
   "Other Books": "වෙනත් පොත්",
   "Pick entries to merge into this one, such as the same book read from another file.": "මෙයට ඒකාබද්ධ කිරීමට ඇතුළත් කිරීම් තෝරන්න, උදා. වෙනත් ගොනුවකින් කියවූ එම පොතම.",
-  "Pick the entry to keep. The others merge into it.": "තබා ගත යුතු ඇතුළත් කිරීම තෝරන්න. අනෙක් ඒවා එයට ඒකාබද්ධ වේ."
+  "Pick the entry to keep. The others merge into it.": "තබා ගත යුතු ඇතුළත් කිරීම තෝරන්න. අනෙක් ඒවා එයට ඒකාබද්ධ වේ.",
+  "Text recognition failed on page {{page}}": "පිටුව {{page}} හි පෙළ හඳුනාගැනීම අසාර්ථක විය",
+  "Text recognition failed": "පෙළ හඳුනාගැනීම අසාර්ථක විය",
+  "Recognize Text": "පෙළ හඳුනාගැනීම",
+  "Text Language": "පෙළේ භාෂාව",
+  "Recognizing text: {{progress}}%": "පෙළ හඳුනාගනිමින්: {{progress}}%",
+  "Preparing text recognition...": "පෙළ හඳුනාගැනීම සූදානම් කරමින්...",
+  "Text recognition continues in the background.": "පෙළ හඳුනාගැනීම පසුබිමේ දිගටම සිදු වේ."
 }

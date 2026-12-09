@@ -3211,5 +3211,12 @@
   "Same Title": "Même titre",
   "Other Books": "Autres livres",
   "Pick entries to merge into this one, such as the same book read from another file.": "Choisissez les entrées à fusionner dans celle-ci, comme le même livre lu depuis un autre fichier.",
-  "Pick the entry to keep. The others merge into it.": "Choisissez l’entrée à conserver. Les autres y sont fusionnées."
+  "Pick the entry to keep. The others merge into it.": "Choisissez l’entrée à conserver. Les autres y sont fusionnées.",
+  "Text recognition failed on page {{page}}": "Échec de la reconnaissance du texte à la page {{page}}",
+  "Text recognition failed": "Échec de la reconnaissance du texte",
+  "Recognize Text": "Reconnaissance du texte",
+  "Text Language": "Langue du texte",
+  "Recognizing text: {{progress}}%": "Reconnaissance du texte : {{progress}} %",
+  "Preparing text recognition...": "Préparation de la reconnaissance du texte...",
+  "Text recognition continues in the background.": "La reconnaissance du texte se poursuit en arrière-plan."
 }

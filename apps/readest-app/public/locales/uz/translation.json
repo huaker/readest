@@ -3132,5 +3132,12 @@
   "Same Title": "Bir xil nom",
   "Other Books": "Boshqa kitoblar",
   "Pick entries to merge into this one, such as the same book read from another file.": "Bunga birlashtiriladigan yozuvlarni tanlang, masalan boshqa fayldan oʻqilgan oʻsha kitob.",
-  "Pick the entry to keep. The others merge into it.": "Qoladigan yozuvni tanlang. Qolganlari unga birlashtiriladi."
+  "Pick the entry to keep. The others merge into it.": "Qoladigan yozuvni tanlang. Qolganlari unga birlashtiriladi.",
+  "Text recognition failed on page {{page}}": "{{page}}-sahifada matnni aniqlab bo‘lmadi",
+  "Text recognition failed": "Matnni aniqlab bo‘lmadi",
+  "Recognize Text": "Matnni aniqlash",
+  "Text Language": "Matn tili",
+  "Recognizing text: {{progress}}%": "Matn aniqlanmoqda: {{progress}}%",
+  "Preparing text recognition...": "Matnni aniqlash tayyorlanmoqda...",
+  "Text recognition continues in the background.": "Matnni aniqlash fonda davom etadi."
 }

@@ -3053,5 +3053,12 @@
   "Same Title": "Cùng tiêu đề",
   "Other Books": "Sách khác",
   "Pick entries to merge into this one, such as the same book read from another file.": "Chọn các mục để gộp vào mục này, chẳng hạn cùng một cuốn sách đọc từ tệp khác.",
-  "Pick the entry to keep. The others merge into it.": "Chọn mục cần giữ. Các mục khác sẽ được gộp vào đó."
+  "Pick the entry to keep. The others merge into it.": "Chọn mục cần giữ. Các mục khác sẽ được gộp vào đó.",
+  "Text recognition failed on page {{page}}": "Không thể nhận dạng văn bản ở trang {{page}}",
+  "Text recognition failed": "Không thể nhận dạng văn bản",
+  "Recognize Text": "Nhận dạng văn bản",
+  "Text Language": "Ngôn ngữ văn bản",
+  "Recognizing text: {{progress}}%": "Đang nhận dạng văn bản: {{progress}}%",
+  "Preparing text recognition...": "Đang chuẩn bị nhận dạng văn bản...",
+  "Text recognition continues in the background.": "Quá trình nhận dạng văn bản tiếp tục chạy trong nền."
 }

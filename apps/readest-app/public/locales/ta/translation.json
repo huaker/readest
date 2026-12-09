@@ -3132,5 +3132,12 @@
   "Same Title": "அதே தலைப்பு",
   "Other Books": "பிற புத்தகங்கள்",
   "Pick entries to merge into this one, such as the same book read from another file.": "இதில் இணைக்க வேண்டிய பதிவுகளைத் தேர்ந்தெடுக்கவும், எ.கா. வேறு கோப்பிலிருந்து படித்த அதே புத்தகம்.",
-  "Pick the entry to keep. The others merge into it.": "வைத்திருக்க வேண்டிய பதிவைத் தேர்ந்தெடுக்கவும். மற்றவை அதில் இணைக்கப்படும்."
+  "Pick the entry to keep. The others merge into it.": "வைத்திருக்க வேண்டிய பதிவைத் தேர்ந்தெடுக்கவும். மற்றவை அதில் இணைக்கப்படும்.",
+  "Text recognition failed on page {{page}}": "பக்கம் {{page}} இல் உரை அறிதல் தோல்வியடைந்தது",
+  "Text recognition failed": "உரை அறிதல் தோல்வியடைந்தது",
+  "Recognize Text": "உரை அறிதல்",
+  "Text Language": "உரையின் மொழி",
+  "Recognizing text: {{progress}}%": "உரை அறியப்படுகிறது: {{progress}}%",
+  "Preparing text recognition...": "உரை அறிதலுக்குத் தயாராகிறது...",
+  "Text recognition continues in the background.": "உரை அறிதல் பின்னணியில் தொடர்கிறது."
 }

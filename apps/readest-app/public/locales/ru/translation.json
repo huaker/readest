@@ -3290,5 +3290,12 @@
   "Same Title": "То же название",
   "Other Books": "Другие книги",
   "Pick entries to merge into this one, such as the same book read from another file.": "Выберите записи, которые нужно объединить с этой, например ту же книгу, прочитанную из другого файла.",
-  "Pick the entry to keep. The others merge into it.": "Выберите запись, которая останется. Остальные будут объединены с ней."
+  "Pick the entry to keep. The others merge into it.": "Выберите запись, которая останется. Остальные будут объединены с ней.",
+  "Text recognition failed on page {{page}}": "Не удалось распознать текст на странице {{page}}",
+  "Text recognition failed": "Не удалось распознать текст",
+  "Recognize Text": "Распознавание текста",
+  "Text Language": "Язык текста",
+  "Recognizing text: {{progress}}%": "Распознавание текста: {{progress}}%",
+  "Preparing text recognition...": "Подготовка распознавания текста...",
+  "Text recognition continues in the background.": "Распознавание текста продолжится в фоновом режиме."
 }

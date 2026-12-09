@@ -3053,5 +3053,12 @@
   "Same Title": "མཚན་བྱང་གཅིག་མཚུངས།",
   "Other Books": "དཔེ་དེབ་གཞན།",
   "Pick entries to merge into this one, such as the same book read from another file.": "འདིའི་ནང་མཉམ་སྡེབ་བྱ་རྒྱུའི་ཚན་པ་འདེམས། དཔེར་ན་ཡིག་ཆ་གཞན་ནས་ཀློག་པའི་དཔེ་དེབ་གཅིག་པ།",
-  "Pick the entry to keep. The others merge into it.": "ཉར་རྒྱུའི་ཚན་པ་འདེམས། གཞན་རྣམས་དེའི་ནང་མཉམ་སྡེབ་བྱེད།"
+  "Pick the entry to keep. The others merge into it.": "ཉར་རྒྱུའི་ཚན་པ་འདེམས། གཞན་རྣམས་དེའི་ནང་མཉམ་སྡེབ་བྱེད།",
+  "Text recognition failed on page {{page}}": "ཤོག་ངོས་ {{page}} ཐོག་གི་ཡི་གེ་ངོས་འཛིན་ཕམ་པ།",
+  "Text recognition failed": "ཡི་གེ་ངོས་འཛིན་ཕམ་པ།",
+  "Recognize Text": "ཡི་གེ་ངོས་འཛིན།",
+  "Text Language": "ཡི་གེའི་སྐད་ཡིག",
+  "Recognizing text: {{progress}}%": "ཡི་གེ་ངོས་འཛིན་བྱེད་བཞིན་པ། {{progress}}%",
+  "Preparing text recognition...": "ཡི་གེ་ངོས་འཛིན་གྲ་སྒྲིག་བྱེད་བཞིན་པ།...",
+  "Text recognition continues in the background.": "ཡི་གེ་ངོས་འཛིན་རྒྱབ་ལྗོངས་སུ་མུ་མཐུད་བྱེད་བཞིན་ཡོད།"
 }

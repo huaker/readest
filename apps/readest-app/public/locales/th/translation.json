@@ -3053,5 +3053,12 @@
   "Same Title": "ชื่อเรื่องเดียวกัน",
   "Other Books": "หนังสืออื่น",
   "Pick entries to merge into this one, such as the same book read from another file.": "เลือกรายการที่จะรวมเข้ากับรายการนี้ เช่น หนังสือเล่มเดียวกันที่อ่านจากไฟล์อื่น",
-  "Pick the entry to keep. The others merge into it.": "เลือกรายการที่จะเก็บไว้ รายการอื่นจะถูกรวมเข้ากับรายการนั้น"
+  "Pick the entry to keep. The others merge into it.": "เลือกรายการที่จะเก็บไว้ รายการอื่นจะถูกรวมเข้ากับรายการนั้น",
+  "Text recognition failed on page {{page}}": "การรู้จำข้อความในหน้า {{page}} ล้มเหลว",
+  "Text recognition failed": "การรู้จำข้อความล้มเหลว",
+  "Recognize Text": "การรู้จำข้อความ",
+  "Text Language": "ภาษาของข้อความ",
+  "Recognizing text: {{progress}}%": "กำลังรู้จำข้อความ: {{progress}}%",
+  "Preparing text recognition...": "กำลังเตรียมการรู้จำข้อความ...",
+  "Text recognition continues in the background.": "การรู้จำข้อความจะดำเนินต่อในเบื้องหลัง"
 }

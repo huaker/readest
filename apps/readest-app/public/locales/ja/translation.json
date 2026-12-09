@@ -3053,5 +3053,12 @@
   "Same Title": "同じタイトル",
   "Other Books": "その他の本",
   "Pick entries to merge into this one, such as the same book read from another file.": "この項目に統合する項目を選んでください（別のファイルで読んだ同じ本など）。",
-  "Pick the entry to keep. The others merge into it.": "残す項目を選んでください。ほかの項目はそこに統合されます。"
+  "Pick the entry to keep. The others merge into it.": "残す項目を選んでください。ほかの項目はそこに統合されます。",
+  "Text recognition failed on page {{page}}": "{{page}} ページの文字認識に失敗しました",
+  "Text recognition failed": "文字認識に失敗しました",
+  "Recognize Text": "文字認識",
+  "Text Language": "テキストの言語",
+  "Recognizing text: {{progress}}%": "文字を認識中: {{progress}}%",
+  "Preparing text recognition...": "文字認識を準備中...",
+  "Text recognition continues in the background.": "文字認識はバックグラウンドで続行されます。"
 }

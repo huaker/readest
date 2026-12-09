@@ -3211,5 +3211,12 @@
   "Same Title": "Stesso titolo",
   "Other Books": "Altri libri",
   "Pick entries to merge into this one, such as the same book read from another file.": "Scegli le voci da unire a questa, come lo stesso libro letto da un altro file.",
-  "Pick the entry to keep. The others merge into it.": "Scegli la voce da mantenere. Le altre vengono unite a essa."
+  "Pick the entry to keep. The others merge into it.": "Scegli la voce da mantenere. Le altre vengono unite a essa.",
+  "Text recognition failed on page {{page}}": "Riconoscimento del testo non riuscito a pagina {{page}}",
+  "Text recognition failed": "Riconoscimento del testo non riuscito",
+  "Recognize Text": "Riconoscimento del testo",
+  "Text Language": "Lingua del testo",
+  "Recognizing text: {{progress}}%": "Riconoscimento del testo: {{progress}}%",
+  "Preparing text recognition...": "Preparazione del riconoscimento del testo...",
+  "Text recognition continues in the background.": "Il riconoscimento del testo continua in background."
 }
