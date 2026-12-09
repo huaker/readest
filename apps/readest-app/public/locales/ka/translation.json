@@ -3132,5 +3132,10 @@
   "Same Title": "იგივე სათაური",
   "Other Books": "სხვა წიგნები",
   "Pick entries to merge into this one, such as the same book read from another file.": "აირჩიეთ ჩანაწერები ამაში გასაერთიანებლად, მაგალითად იგივე წიგნი, წაკითხული სხვა ფაილიდან.",
-  "Pick the entry to keep. The others merge into it.": "აირჩიეთ ჩანაწერი, რომელიც დარჩება. დანარჩენები მასში გაერთიანდება."
+  "Pick the entry to keep. The others merge into it.": "აირჩიეთ ჩანაწერი, რომელიც დარჩება. დანარჩენები მასში გაერთიანდება.",
+  "More Statistics": "მეტი სტატისტიკა",
+  "Average Pace": "საშუალო ტემპი",
+  "{{minutes}} min/page": "{{minutes}} წთ/გვერდი",
+  "Days Read": "კითხვის დღეები",
+  "Reading Days": "კითხვის დღეები"
 }

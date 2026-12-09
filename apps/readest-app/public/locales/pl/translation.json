@@ -3290,5 +3290,10 @@
   "Same Title": "Ten sam tytuł",
   "Other Books": "Inne książki",
   "Pick entries to merge into this one, such as the same book read from another file.": "Wybierz wpisy do scalenia z tym, np. tę samą książkę czytaną z innego pliku.",
-  "Pick the entry to keep. The others merge into it.": "Wybierz wpis, który zostanie. Pozostałe zostaną z nim scalone."
+  "Pick the entry to keep. The others merge into it.": "Wybierz wpis, który zostanie. Pozostałe zostaną z nim scalone.",
+  "More Statistics": "Więcej statystyk",
+  "Average Pace": "Średnie tempo",
+  "{{minutes}} min/page": "{{minutes}} min/stronę",
+  "Days Read": "Dni czytania",
+  "Reading Days": "Dni czytania"
 }
